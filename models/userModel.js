@@ -18,7 +18,8 @@ const addressSchema = new mongoose.Schema({
     },
     zipcode:{
         type:String,
-        required:true
+        required:true,
+        maxLength:6,
     },
     geo:[geoSchema]
 })
@@ -33,8 +34,10 @@ const userSchema = new mongoose.Schema({
         required:true
     },
     phone:{
-        type:String,
-        required:true
+        type:Number,
+        required:true,
+        maxLength:10,
+
     },
     company:{
         type:String,
